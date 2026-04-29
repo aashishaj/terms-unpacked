@@ -14,7 +14,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.PROD ? "/terms-unpacked" : ""}>
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/play/:appId" element={<PlayPage />} />
